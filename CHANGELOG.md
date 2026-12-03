@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.8.0
 
 - Code Review Workspace 1.10 or newer: agents review their folder with `bb review` and report on each comment you send. The board reads where each review stands from Code Review Workspace's published status and finds it by the ticket's folder or threads. A ticket's page has Open review / Review changes. An older Code Review Workspace counts as missing.
 - A review's branch names a Linear ticket only by its whole key: ABC-1 no longer matches `abc-12`.
