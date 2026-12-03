@@ -73,7 +73,9 @@ with a diff against the round before.
   `repo#12`, branches start with the issue number, and lookups use `gh` on the
   bb server. A CLI `bb conductor report` needs the full `repo#12` key; a bare
   `#12` only resolves from an agent's thread.
-- **Code Review Workspace**: review rounds waiting on you.
+- **Code Review Workspace** (1.10 or newer; older counts as missing): reviews
+  of each ticket's folder and threads waiting on you, and **Review changes**
+  on the ticket page.
 - **GitHub PR Status** (bundled): the PR of each ticket's branch.
 
 Without them the board still works from thread titles and agent reports.

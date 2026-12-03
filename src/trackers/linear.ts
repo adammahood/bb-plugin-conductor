@@ -172,8 +172,10 @@ export class LinearTracker implements IssueTracker {
     }
   }
 
+  /** Whole key only: ABC-1 is not in abc-12. */
   matchesBranch(key: string, branch: string): boolean {
-    return branch.toLowerCase().includes(key.toLowerCase());
+    const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return new RegExp(`(?<![a-z0-9])${escaped}(?![a-z0-9])`, "i").test(branch);
   }
 
   matchesPlanFile(key: string, fileName: string): boolean {

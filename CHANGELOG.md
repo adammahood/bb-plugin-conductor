@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Code Review Workspace 1.10 or newer: agents review their folder with `bb review` and report on each comment you send. The board reads where each review stands from Code Review Workspace's published status and finds it by the ticket's folder or threads. A ticket's page has Open review / Review changes. An older Code Review Workspace counts as missing.
+- A review's branch names a Linear ticket only by its whole key: ABC-1 no longer matches `abc-12`.
+- A click anywhere on a ticket's card opens its page.
+- Links on the board look like links, and a plan card in Waiting on you opens its review from a click anywhere on it.
+- The board no longer polls Code Review Workspace on a timer: it re-reads reviews after activity on a ticket's threads, and when the board page opens or comes back into view.
 - A ticket thread spawned with a prompt now gets the board's tools, the conductor skill and the board's rules in its first session. That session could start before the board had found the thread, and then ran without them. The thread's role now comes from its parent and title when its session starts, the same way the board finds tickets, and the board records it straight away.
 
 ## 0.7.0
